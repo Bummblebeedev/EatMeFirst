@@ -63,3 +63,7 @@ Built with SwiftUI, SwiftData, WidgetKit, Vision, VisionKit and App Intents.
 ## Good to know
 
 Scanned dates and food types are suggestions. Always check the date on the package.
+
+## License
+
+[MIT](LICENSE)
